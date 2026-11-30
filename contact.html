@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ติดต่อ | Portfolio ณัฐนันท์ ใจดี</title><script src="https://cdn.tailwindcss.com"></script><link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet"><script>tailwind.config={theme:{extend:{colors:{navy:"#14284b",sky:"#e8eef7",gold:"#c9a227"},fontFamily:{sans:["Sarabun","sans-serif"],head:["Prompt","sans-serif"]}}}}</script></head><body class="bg-white text-slate-700 font-sans"><div id="nav"></div><main>
+<section class="max-w-6xl mx-auto px-4 py-12"><h1 class="font-head text-4xl text-navy">ติดต่อฉัน</h1>
+<div class="grid md:grid-cols-2 gap-10 mt-8"><div>
+<ul class="space-y-3"><li>📧 อีเมล: natthanan.j@example.com</li><li>📞 โทร: 081-234-5678</li><li>💬 Line: @natthanan.j</li><li>📷 Instagram: @natthanan.portfolio</li></ul>
+<p class="mt-6 text-sm">สแกน QR Code เพื่อเพิ่มเพื่อนใน Line</p>
+<!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png (ตัวอย่างสร้างจาก api.qrserver.com เพราะ Unsplash ไม่มีรูป QR) -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/example" alt="QR Code Line" class="w-40 aspect-square object-cover border rounded-lg p-2 mt-2"></div>
+<form id="cform" class="bg-sky rounded-lg p-6 space-y-4"><div><label class="block text-sm font-semibold text-navy" for="n">ชื่อ</label><input id="n" required class="w-full rounded border p-2 mt-1"></div>
+<div><label class="block text-sm font-semibold text-navy" for="e">อีเมล</label><input id="e" type="email" required class="w-full rounded border p-2 mt-1"></div>
+<div><label class="block text-sm font-semibold text-navy" for="m">ข้อความ</label><textarea id="m" rows="5" required class="w-full rounded border p-2 mt-1"></textarea></div>
+<button class="bg-navy text-white px-6 py-3 rounded hover:bg-navy/90">ส่งข้อความ</button></form></div></section>
+</main><div id="foot"></div><script src="main.js"></script></body></html>
